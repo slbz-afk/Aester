@@ -60,7 +60,7 @@ Aester 永久免费、开源，无需账号。
 Get-FileHash .\Aester-…-Setup.exe -Algorithm SHA256
 ```
 
-把 `Aester-…-Setup.exe` 整个换成你下载的文件名，例如 `.\Aester-1.0.0-rc.1-Setup.exe`。（在文件资源管理器中打开安装包所在文件夹，在地址栏输入 powershell 后回车，即可在该文件夹打开 PowerShell。）输出的 Hash 与 `SHA256SUMS.txt` 里同名文件那一行相同（大小写不同不要紧），说明文件完整。
+把 `Aester-…-Setup.exe` 整个换成你下载的文件名，例如 `.\Aester-1.0.0-rc.2-Setup.exe`。（在文件资源管理器中打开安装包所在文件夹，在地址栏输入 powershell 后回车，即可在该文件夹打开 PowerShell。）输出的 Hash 与 `SHA256SUMS.txt` 里同名文件那一行相同（大小写不同不要紧），说明文件完整。
 
 ### Windows 智能应用控制
 
