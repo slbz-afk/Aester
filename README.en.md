@@ -60,7 +60,7 @@ Download `Aester-…-Setup.exe` from [Releases](https://github.com/slbz-afk/Aest
 Get-FileHash .\Aester-…-Setup.exe -Algorithm SHA256
 ```
 
-Replace the whole `Aester-…-Setup.exe` with the name of the file you downloaded, for example `.\Aester-1.0.0-rc.1-Setup.exe`. (To open PowerShell in that folder, type powershell in File Explorer's address bar and press Enter.) If the Hash shown equals the line for the same file in `SHA256SUMS.txt` (upper or lower case does not matter), the file is intact.
+Replace the whole `Aester-…-Setup.exe` with the name of the file you downloaded, for example `.\Aester-1.0.0-rc.2-Setup.exe`. (To open PowerShell in that folder, type powershell in File Explorer's address bar and press Enter.) If the Hash shown equals the line for the same file in `SHA256SUMS.txt` (upper or lower case does not matter), the file is intact.
 
 ### Windows Smart App Control
 

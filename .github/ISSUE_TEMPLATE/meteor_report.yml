@@ -18,7 +18,7 @@ body:
     attributes:
       label: Aester 版本
       description: 帮助 → 关于 Aester，或安装包文件名
-      placeholder: 1.0.0-rc.1
+      placeholder: 1.0.0-rc.2
     validations:
       required: true
   - type: input
